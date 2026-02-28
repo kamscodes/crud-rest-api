@@ -31,3 +31,9 @@ build/
 
 ### VS Code ###
 .vscode/
+
+#
+crud/src/main/resources/application.properties
+crud/src/main/resources/application.yml
+crud/src/main/resources/application-*.properties
+crud/src/main/resources/application-*.yml
