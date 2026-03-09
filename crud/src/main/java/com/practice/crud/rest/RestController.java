@@ -2,6 +2,7 @@ package com.practice.crud.rest;
 
 import com.practice.crud.dao.EmployeeDAO;
 import com.practice.crud.entity.Employee;
+import com.practice.crud.exception.EmployeeNotFoundException;
 import com.practice.crud.service.EmployeeService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
