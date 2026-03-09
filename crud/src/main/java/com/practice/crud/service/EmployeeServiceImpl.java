@@ -2,6 +2,7 @@ package com.practice.crud.service;
 
 import com.practice.crud.dao.EmployeeDAO;
 import com.practice.crud.entity.Employee;
+import com.practice.crud.exception.EmployeeNotFoundException;
 import jakarta.transaction.Transactional;
 import org.springframework.stereotype.Service;
 
@@ -22,6 +23,9 @@ public class EmployeeServiceImpl implements EmployeeService{
 
     @Override
     public Employee findById(int id) {
+        if(employeeDao.findById(id) == null){
+            throw new EmployeeNotFoundException("Employee with " + id + " not found");
+        }
         return employeeDao.findById(id);
     }
 
